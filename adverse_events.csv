@@ -1,0 +1,608 @@
+adverse_event_id,participant_id,event_day,event_type,severity,serious_adverse_event,related_to_study_intervention,action_taken,event_outcome
+AE-000001,TRG-00010,22,Other,Moderate,No,Possible,Study intervention interrupted,Recovered
+AE-000002,TRG-00013,8,Diarrhoea worsening,Mild,No,Unrelated,Treatment given,Recovered
+AE-000003,TRG-00013,23,Diarrhoea worsening,Moderate,No,Possible,None,Recovered
+AE-000004,TRG-00014,24,Abdominal discomfort,Mild,No,Unrelated,Treatment given,Recovered
+AE-000005,TRG-00015,17,Rash,Moderate,No,Possible,None,Recovered
+AE-000006,TRG-00015,22,Vomiting,Mild,No,Unlikely,Hospitalisation,Recovered
+AE-000007,TRG-00016,27,Fever,Moderate,No,Unrelated,Treatment given,Recovered
+AE-000008,TRG-00018,26,Other,Moderate,No,Probable,None,Recovered
+AE-000009,TRG-00019,5,Abdominal discomfort,Moderate,No,Unrelated,None,Recovered
+AE-000010,TRG-00019,26,Rash,Moderate,No,Possible,Study intervention interrupted,Recovered
+AE-000011,TRG-00024,1,Vomiting,Mild,No,Possible,Treatment given,Recovered
+AE-000012,TRG-00026,7,Abdominal discomfort,Mild,No,Unrelated,Treatment given,Recovered
+AE-000013,TRG-00030,20,Rash,Moderate,No,Unlikely,None,Recovering
+AE-000014,TRG-00041,18,Fever,Mild,No,Unlikely,Treatment given,Recovered
+AE-000015,TRG-00042,25,Vomiting,Mild,No,Unrelated,Treatment given,Recovered
+AE-000016,TRG-00042,12,Vomiting,Moderate,No,Possible,None,Recovered
+AE-000017,TRG-00045,7,Abdominal discomfort,Moderate,No,Unrelated,Treatment given,Recovering
+AE-000018,TRG-00049,11,Abdominal discomfort,Mild,No,Possible,Study intervention interrupted,Recovered
+AE-000019,TRG-00049,24,Fever,Moderate,No,Possible,Other,Recovered
+AE-000020,TRG-00050,23,Fever,Mild,No,Possible,Study intervention interrupted,Recovered
+AE-000021,TRG-00059,26,Abdominal discomfort,Moderate,No,Unrelated,Treatment given,Recovering
+AE-000022,TRG-00062,23,Fever,Moderate,No,Unrelated,Hospitalisation,Recovered
+AE-000023,TRG-00091,25,Fever,Moderate,No,Possible,Treatment given,Recovering
+AE-000024,TRG-00094,17,Dehydration worsening,Mild,No,Possible,Treatment given,Recovered
+AE-000025,TRG-00095,26,Abdominal discomfort,Mild,No,Possible,Study intervention interrupted,Recovered
+AE-000026,TRG-00097,6,Diarrhoea worsening,Mild,No,Unrelated,Study intervention interrupted,Recovered
+AE-000027,TRG-00099,11,Fever,Mild,No,Possible,Hospitalisation,Recovering
+AE-000028,TRG-00100,18,Rash,Mild,No,Unrelated,None,Recovered
+AE-000029,TRG-00102,23,Vomiting,Moderate,No,Possible,None,Recovering
+AE-000030,TRG-00104,6,Abdominal discomfort,Moderate,No,Possible,Other,Recovering
+AE-000031,TRG-00104,2,Vomiting,Severe,No,Unrelated,Treatment given,Unknown
+AE-000032,TRG-00104,5,Rash,Mild,No,Possible,None,Recovered
+AE-000033,TRG-00105,27,Dehydration worsening,Moderate,No,Probable,None,Recovered
+AE-000034,TRG-00109,14,Fever,Mild,No,Possible,None,Recovered
+AE-000035,TRG-00109,12,Dehydration worsening,Mild,No,Unlikely,Study intervention interrupted,Recovered
+AE-000036,TRG-00117,12,Fever,Moderate,No,Possible,None,Recovered
+AE-000037,TRG-00120,24,Rash,Moderate,No,Unrelated,Treatment given,Recovered
+AE-000038,TRG-00124,4,Fever,Mild,No,Unlikely,Treatment given,Not recovered
+AE-000039,TRG-00137,19,Dehydration worsening,Mild,No,Possible,Other,Not recovered
+AE-000040,TRG-00147,3,Vomiting,Mild,No,Unrelated,Hospitalisation,Recovered
+AE-000041,TRG-00151,1,Diarrhoea worsening,Moderate,No,Unlikely,Study intervention interrupted,Recovering
+AE-000042,TRG-00157,28,Rash,Moderate,No,Unlikely,Treatment given,Not recovered
+AE-000043,TRG-00177,10,Diarrhoea worsening,Moderate,No,Possible,None,Recovered
+AE-000044,TRG-00181,21,Other,Moderate,No,Possible,Treatment given,Recovered
+AE-000045,TRG-00182,14,Fever,Mild,No,Possible,Treatment given,Recovered
+AE-000046,TRG-00184,6,Other,Moderate,No,Unlikely,None,Recovered
+AE-000047,TRG-00192,23,Vomiting,Severe,Yes,Possible,None,Recovered
+AE-000048,TRG-00192,8,Abdominal discomfort,Mild,No,Unrelated,None,Recovered
+AE-000049,TRG-00194,14,Rash,Mild,No,Possible,Other,Recovered
+AE-000050,TRG-00199,13,Dehydration worsening,Mild,No,Probable,Study intervention interrupted,Recovered
+AE-000051,TRG-00203,13,Rash,Severe,Yes,Unrelated,Other,Recovered
+AE-000052,TRG-00204,20,Other,Moderate,No,Unlikely,None,Recovered
+AE-000053,TRG-00204,11,Fever,Mild,No,Possible,Treatment given,Recovered
+AE-000054,TRG-00207,25,Fever,Mild,No,Possible,Study intervention interrupted,Recovered
+AE-000055,TRG-00215,20,Diarrhoea worsening,Mild,No,Probable,Treatment given,Recovered
+AE-000056,TRG-00220,23,Fever,Moderate,No,Unrelated,Treatment given,Recovered
+AE-000057,TRG-00224,2,Rash,Moderate,No,Unlikely,Study intervention interrupted,Recovered
+AE-000058,TRG-00231,4,Diarrhoea worsening,Mild,No,Possible,Treatment given,Recovered
+AE-000059,TRG-00232,17,Fever,Mild,No,Unrelated,Study intervention interrupted,Unknown
+AE-000060,TRG-00234,20,Other,Moderate,No,Unlikely,Treatment given,Recovering
+AE-000061,TRG-00237,7,Dehydration worsening,Mild,Yes,Unrelated,None,Recovering
+AE-000062,TRG-00243,13,Rash,Mild,No,Unlikely,Other,Recovered
+AE-000063,TRG-00245,17,Vomiting,Mild,No,Unrelated,None,Recovered
+AE-000064,TRG-00250,14,Other,Mild,No,Unrelated,Treatment given,Recovered
+AE-000065,TRG-00251,2,Vomiting,Mild,No,Unrelated,Other,Recovered
+AE-000066,TRG-00253,12,Abdominal discomfort,Mild,No,Possible,None,Recovered
+AE-000067,TRG-00253,6,Fever,Mild,No,Possible,Other,Recovered
+AE-000068,TRG-00258,26,Fever,Mild,No,Possible,Other,Recovered
+AE-000069,TRG-00270,11,Dehydration worsening,Moderate,No,Possible,None,Not recovered
+AE-000070,TRG-00277,22,Diarrhoea worsening,Moderate,No,Unrelated,Hospitalisation,Recovered
+AE-000071,TRG-00280,23,Diarrhoea worsening,Mild,No,Unrelated,Treatment given,Recovered
+AE-000072,TRG-00282,26,Vomiting,Mild,No,Probable,None,Recovered
+AE-000073,TRG-00287,3,Abdominal discomfort,Moderate,No,Unlikely,None,Recovered
+AE-000074,TRG-00294,28,Vomiting,Moderate,No,Possible,Treatment given,Recovered
+AE-000075,TRG-00305,27,Rash,Moderate,No,Unrelated,None,Recovered
+AE-000076,TRG-00324,19,Vomiting,Mild,No,Possible,None,Recovered
+AE-000077,TRG-00336,12,Vomiting,Mild,No,Unrelated,Hospitalisation,Recovering
+AE-000078,TRG-00337,17,Dehydration worsening,Mild,No,Unrelated,Treatment given,Recovered
+AE-000079,TRG-00340,4,Diarrhoea worsening,Mild,No,Unlikely,Other,Recovered
+AE-000080,TRG-00342,10,Diarrhoea worsening,Mild,No,Possible,Treatment given,Unknown
+AE-000081,TRG-00352,28,Rash,Mild,No,Possible,Treatment given,Recovered
+AE-000082,TRG-00353,25,Fever,Moderate,No,Unrelated,Treatment given,Recovered
+AE-000083,TRG-00356,24,Abdominal discomfort,Severe,No,Unrelated,Treatment given,Recovered
+AE-000084,TRG-00362,24,Vomiting,Mild,No,Possible,None,Recovered
+AE-000085,TRG-00364,12,Abdominal discomfort,Moderate,No,Unrelated,None,Recovered
+AE-000086,TRG-00366,5,Vomiting,Mild,No,Possible,None,Recovered
+AE-000087,TRG-00367,23,Diarrhoea worsening,Moderate,No,Probable,None,Recovered
+AE-000088,TRG-00367,24,Diarrhoea worsening,Severe,No,Possible,Treatment given,Recovered
+AE-000089,TRG-00372,12,Abdominal discomfort,Severe,No,Unrelated,Hospitalisation,Recovered
+AE-000090,TRG-00373,2,Abdominal discomfort,Mild,No,Unlikely,Treatment given,Recovered
+AE-000091,TRG-00379,4,Diarrhoea worsening,Moderate,No,Possible,Treatment given,Recovered
+AE-000092,TRG-00380,1,Fever,Moderate,No,Unlikely,Hospitalisation,Recovered
+AE-000093,TRG-00396,14,Other,Mild,No,Probable,Other,Recovering
+AE-000094,TRG-00397,24,Vomiting,Moderate,No,Possible,Treatment given,Recovering
+AE-000095,TRG-00402,12,Rash,Mild,No,Unlikely,Treatment given,Recovered
+AE-000096,TRG-00415,6,Rash,Severe,Yes,Unrelated,Treatment given,Recovered
+AE-000097,TRG-00418,5,Fever,Moderate,No,Unrelated,None,Recovered
+AE-000098,TRG-00427,13,Fever,Moderate,No,Unrelated,Study intervention interrupted,Recovered
+AE-000099,TRG-00430,17,Dehydration worsening,Severe,Yes,Unrelated,Treatment given,Recovered
+AE-000100,TRG-00438,9,Diarrhoea worsening,Mild,No,Unlikely,Treatment given,Recovered
+AE-000101,TRG-00438,24,Fever,Moderate,No,Possible,Hospitalisation,Recovered
+AE-000102,TRG-00440,28,Vomiting,Mild,No,Unrelated,Treatment given,Recovering
+AE-000103,TRG-00444,2,Other,Moderate,No,Unlikely,None,Recovered
+AE-000104,TRG-00449,3,Other,Mild,No,Unrelated,Hospitalisation,Recovered
+AE-000105,TRG-00450,26,Fever,Moderate,No,Unlikely,Treatment given,Recovered
+AE-000106,TRG-00450,6,Rash,Moderate,No,Probable,None,Recovered
+AE-000107,TRG-00450,27,Vomiting,Mild,No,Unlikely,None,Recovered
+AE-000108,TRG-00453,21,Abdominal discomfort,Mild,No,Unrelated,None,Recovered
+AE-000109,TRG-00466,14,Abdominal discomfort,Severe,No,Unrelated,Treatment given,Recovered
+AE-000110,TRG-00467,22,Rash,Mild,No,Unrelated,None,Recovered
+AE-000111,TRG-00474,10,Vomiting,Moderate,No,Possible,Treatment given,Recovered
+AE-000112,TRG-00479,12,Other,Mild,No,Unrelated,Treatment given,Recovered
+AE-000113,TRG-00487,21,Diarrhoea worsening,Moderate,No,Unlikely,Study intervention interrupted,Not recovered
+AE-000114,TRG-00487,9,Other,Moderate,No,Unrelated,Other,Recovered
+AE-000115,TRG-00487,11,Other,Severe,Yes,Unrelated,None,Recovered
+AE-000116,TRG-00500,15,Rash,Mild,No,Unrelated,Treatment given,Recovered
+AE-000117,TRG-00502,4,Diarrhoea worsening,Mild,No,Possible,None,Recovered
+AE-000118,TRG-00517,15,Diarrhoea worsening,Mild,No,Unlikely,Other,Recovering
+AE-000119,TRG-00522,21,Vomiting,Mild,No,Probable,None,Recovered
+AE-000120,TRG-00527,23,Dehydration worsening,Moderate,No,Probable,None,Recovered
+AE-000121,TRG-00531,10,Vomiting,Moderate,No,Unlikely,Treatment given,Recovered
+AE-000122,TRG-00532,14,Fever,Severe,No,Possible,Treatment given,Recovered
+AE-000123,TRG-00533,18,Rash,Mild,No,Possible,None,Recovered
+AE-000124,TRG-00537,21,Diarrhoea worsening,Mild,No,Unlikely,Treatment given,Recovered
+AE-000125,TRG-00556,26,Abdominal discomfort,Mild,No,Probable,Study intervention interrupted,Recovered
+AE-000126,TRG-00559,19,Abdominal discomfort,Moderate,No,Possible,Treatment given,Recovered
+AE-000127,TRG-00561,15,Vomiting,Moderate,No,Possible,None,Recovered
+AE-000128,TRG-00564,26,Rash,Mild,No,Possible,None,Recovered
+AE-000129,TRG-00566,3,Other,Mild,No,Unrelated,Treatment given,Recovering
+AE-000130,TRG-00570,18,Dehydration worsening,Mild,No,Probable,Study intervention interrupted,Recovered
+AE-000131,TRG-00574,20,Vomiting,Moderate,No,Possible,None,Recovering
+AE-000132,TRG-00580,9,Diarrhoea worsening,Mild,No,Unrelated,Other,Recovering
+AE-000133,TRG-00581,5,Fever,Moderate,No,Possible,Treatment given,Recovered
+AE-000134,TRG-00582,14,Rash,Mild,No,Possible,Treatment given,Recovered
+AE-000135,TRG-00593,22,Abdominal discomfort,Mild,No,Unrelated,Study intervention interrupted,Recovered
+AE-000136,TRG-00595,4,Abdominal discomfort,Mild,No,Unrelated,None,Recovered
+AE-000137,TRG-00599,6,Fever,Mild,No,Unrelated,None,Recovered
+AE-000138,TRG-00607,28,Rash,Mild,No,Probable,Study intervention interrupted,Recovered
+AE-000139,TRG-00612,16,Diarrhoea worsening,Moderate,No,Unrelated,None,Recovered
+AE-000140,TRG-00619,25,Abdominal discomfort,Mild,No,Possible,None,Unknown
+AE-000141,TRG-00625,16,Diarrhoea worsening,Severe,No,Possible,Treatment given,Recovered
+AE-000142,TRG-00643,12,Other,Moderate,No,Unrelated,Treatment given,Recovered
+AE-000143,TRG-00645,20,Other,Severe,No,Possible,None,Recovered
+AE-000144,TRG-00645,28,Vomiting,Mild,No,Probable,None,Recovered
+AE-000145,TRG-00651,27,Diarrhoea worsening,Mild,No,Probable,Treatment given,Recovered
+AE-000146,TRG-00652,28,Other,Moderate,No,Unrelated,Other,Recovered
+AE-000147,TRG-00660,28,Vomiting,Mild,No,Possible,None,Recovered
+AE-000148,TRG-00670,26,Fever,Mild,No,Unrelated,None,Recovered
+AE-000149,TRG-00676,8,Abdominal discomfort,Moderate,No,Unrelated,Treatment given,Recovered
+AE-000150,TRG-00688,21,Other,Severe,No,Possible,Treatment given,Not recovered
+AE-000151,TRG-00691,27,Vomiting,Mild,No,Unrelated,Study intervention interrupted,Recovered
+AE-000152,TRG-00696,23,Vomiting,Mild,No,Unrelated,Treatment given,Recovered
+AE-000153,TRG-00698,25,Rash,Moderate,No,Unrelated,Treatment given,Not recovered
+AE-000154,TRG-00699,9,Other,Mild,No,Possible,Study intervention interrupted,Recovering
+AE-000155,TRG-00707,23,Fever,Mild,No,Probable,Treatment given,Recovered
+AE-000156,TRG-00708,11,Other,Moderate,No,Possible,None,Recovering
+AE-000157,TRG-00722,22,Fever,Mild,No,Possible,Treatment given,Not recovered
+AE-000158,TRG-00726,8,Fever,Mild,No,Possible,None,Recovered
+AE-000159,TRG-00726,12,Rash,Moderate,No,Probable,Treatment given,Recovered
+AE-000160,TRG-00739,28,Diarrhoea worsening,Mild,No,Possible,None,Recovered
+AE-000161,TRG-00743,28,Fever,Moderate,No,Unlikely,None,Recovered
+AE-000162,TRG-00751,24,Abdominal discomfort,Mild,No,Unrelated,None,Recovered
+AE-000163,TRG-00754,23,Dehydration worsening,Moderate,No,Possible,Study intervention interrupted,Recovered
+AE-000164,TRG-00754,20,Diarrhoea worsening,Mild,No,Probable,Treatment given,Recovered
+AE-000165,TRG-00756,10,Dehydration worsening,Moderate,No,Unlikely,Study intervention interrupted,Recovered
+AE-000166,TRG-00783,4,Vomiting,Mild,No,Possible,None,Recovered
+AE-000167,TRG-00794,2,Abdominal discomfort,Mild,No,Unlikely,None,Recovered
+AE-000168,TRG-00796,2,Diarrhoea worsening,Mild,No,Possible,None,Not recovered
+AE-000169,TRG-00801,12,Other,Moderate,No,Unlikely,Treatment given,Recovered
+AE-000170,TRG-00802,9,Diarrhoea worsening,Mild,No,Probable,Other,Recovered
+AE-000171,TRG-00804,11,Other,Mild,No,Unrelated,None,Recovered
+AE-000172,TRG-00807,7,Dehydration worsening,Moderate,No,Possible,Other,Recovered
+AE-000173,TRG-00808,2,Abdominal discomfort,Mild,No,Possible,Study intervention interrupted,Recovered
+AE-000174,TRG-00815,12,Fever,Mild,No,Unrelated,Study intervention interrupted,Recovered
+AE-000175,TRG-00818,10,Other,Moderate,No,Unlikely,Hospitalisation,Recovered
+AE-000176,TRG-00820,21,Dehydration worsening,Mild,No,Probable,None,Recovered
+AE-000177,TRG-00823,17,Abdominal discomfort,Moderate,No,Possible,Study intervention interrupted,Recovered
+AE-000178,TRG-00825,13,Abdominal discomfort,Mild,No,Unlikely,Other,Recovered
+AE-000179,TRG-00825,24,Abdominal discomfort,Mild,No,Unlikely,Treatment given,Recovered
+AE-000180,TRG-00825,8,Vomiting,Moderate,No,Unrelated,Treatment given,Recovering
+AE-000181,TRG-00826,16,Diarrhoea worsening,Moderate,No,Possible,Treatment given,Recovered
+AE-000182,TRG-00829,21,Abdominal discomfort,Moderate,No,Probable,Hospitalisation,Recovered
+AE-000183,TRG-00829,13,Abdominal discomfort,Mild,No,Unrelated,Treatment given,Recovered
+AE-000184,TRG-00841,15,Abdominal discomfort,Mild,No,Possible,None,Recovered
+AE-000185,TRG-00848,13,Rash,Moderate,No,Unlikely,None,Recovered
+AE-000186,TRG-00851,15,Diarrhoea worsening,Mild,No,Probable,None,Recovered
+AE-000187,TRG-00857,12,Other,Mild,No,Possible,None,Recovered
+AE-000188,TRG-00859,15,Diarrhoea worsening,Mild,No,Probable,None,Recovered
+AE-000189,TRG-00863,20,Abdominal discomfort,Mild,No,Unrelated,Other,Recovered
+AE-000190,TRG-00864,17,Fever,Severe,No,Unlikely,Treatment given,Recovered
+AE-000191,TRG-00864,7,Dehydration worsening,Moderate,No,Unrelated,Treatment given,Recovered
+AE-000192,TRG-00868,20,Rash,Mild,No,Possible,Other,Recovered
+AE-000193,TRG-00874,13,Dehydration worsening,Mild,No,Unrelated,Treatment given,Recovered
+AE-000194,TRG-00876,8,Rash,Mild,No,Unrelated,Treatment given,Recovered
+AE-000195,TRG-00879,3,Vomiting,Mild,No,Unrelated,Study intervention interrupted,Recovered
+AE-000196,TRG-00880,9,Abdominal discomfort,Mild,No,Probable,Study intervention interrupted,Recovered
+AE-000197,TRG-00881,23,Dehydration worsening,Mild,No,Unrelated,Study intervention interrupted,Recovered
+AE-000198,TRG-00884,26,Diarrhoea worsening,Severe,No,Possible,Study intervention interrupted,Recovered
+AE-000199,TRG-00888,2,Fever,Moderate,No,Unrelated,None,Recovering
+AE-000200,TRG-00896,2,Fever,Moderate,No,Probable,Treatment given,Recovered
+AE-000201,TRG-00899,10,Fever,Moderate,No,Possible,Study intervention interrupted,Recovering
+AE-000202,TRG-00900,11,Vomiting,Severe,No,Unrelated,None,Recovered
+AE-000203,TRG-00901,10,Vomiting,Mild,No,Possible,Study intervention interrupted,Recovered
+AE-000204,TRG-00911,5,Other,Moderate,No,Unlikely,Hospitalisation,Not recovered
+AE-000205,TRG-00917,25,Fever,Moderate,No,Unlikely,None,Recovered
+AE-000206,TRG-00925,28,Vomiting,Moderate,No,Possible,None,Recovered
+AE-000207,TRG-00931,9,Other,Moderate,No,Unrelated,None,Recovered
+AE-000208,TRG-00932,28,Rash,Mild,No,Possible,None,Recovered
+AE-000209,TRG-00935,19,Fever,Moderate,No,Unrelated,None,Recovered
+AE-000210,TRG-00938,25,Abdominal discomfort,Mild,No,Possible,Treatment given,Recovered
+AE-000211,TRG-00939,13,Diarrhoea worsening,Moderate,No,Unrelated,None,Recovering
+AE-000212,TRG-00945,22,Fever,Mild,No,Possible,Other,Unknown
+AE-000213,TRG-00953,9,Vomiting,Mild,No,Unrelated,None,Recovered
+AE-000214,TRG-00962,24,Other,Moderate,No,Unlikely,Other,Recovered
+AE-000215,TRG-00964,7,Vomiting,Severe,Yes,Unrelated,None,Recovered
+AE-000216,TRG-00966,12,Dehydration worsening,Mild,Yes,Probable,None,Recovering
+AE-000217,TRG-00968,21,Abdominal discomfort,Moderate,No,Possible,Treatment given,Recovering
+AE-000218,TRG-00974,28,Abdominal discomfort,Mild,No,Possible,Other,Recovering
+AE-000219,TRG-00985,1,Fever,Mild,No,Possible,None,Recovered
+AE-000220,TRG-01003,16,Dehydration worsening,Moderate,No,Possible,Treatment given,Not recovered
+AE-000221,TRG-01004,7,Vomiting,Mild,No,Possible,None,Recovering
+AE-000222,TRG-01004,19,Diarrhoea worsening,Severe,No,Unlikely,None,Unknown
+AE-000223,TRG-01005,18,Vomiting,Mild,No,Unrelated,Treatment given,Recovered
+AE-000224,TRG-01010,9,Abdominal discomfort,Moderate,No,Possible,Treatment given,Recovered
+AE-000225,TRG-01013,24,Fever,Mild,No,Unrelated,Other,Recovered
+AE-000226,TRG-01033,10,Diarrhoea worsening,Moderate,No,Unlikely,Treatment given,Not recovered
+AE-000227,TRG-01034,27,Abdominal discomfort,Moderate,No,Possible,None,Recovered
+AE-000228,TRG-01038,24,Dehydration worsening,Mild,No,Probable,None,Recovered
+AE-000229,TRG-01044,17,Fever,Moderate,No,Unrelated,Other,Recovered
+AE-000230,TRG-01046,27,Vomiting,Moderate,No,Unlikely,Hospitalisation,Recovered
+AE-000231,TRG-01053,21,Rash,Moderate,No,Unlikely,Other,Recovered
+AE-000232,TRG-01059,12,Other,Mild,No,Possible,Study intervention interrupted,Recovered
+AE-000233,TRG-01063,3,Vomiting,Mild,No,Unrelated,None,Recovered
+AE-000234,TRG-01069,16,Dehydration worsening,Mild,Yes,Possible,Treatment given,Recovering
+AE-000235,TRG-01069,23,Rash,Mild,No,Possible,Treatment given,Recovered
+AE-000236,TRG-01075,10,Abdominal discomfort,Mild,No,Unrelated,Treatment given,Recovered
+AE-000237,TRG-01080,14,Abdominal discomfort,Moderate,No,Unlikely,Other,Recovered
+AE-000238,TRG-01090,18,Other,Mild,No,Possible,None,Recovered
+AE-000239,TRG-01095,28,Vomiting,Mild,No,Unrelated,None,Recovering
+AE-000240,TRG-01095,5,Abdominal discomfort,Mild,No,Unlikely,Other,Recovered
+AE-000241,TRG-01108,8,Vomiting,Mild,No,Unrelated,None,Recovered
+AE-000242,TRG-01128,9,Diarrhoea worsening,Mild,No,Possible,Treatment given,Recovered
+AE-000243,TRG-01130,6,Diarrhoea worsening,Mild,No,Unlikely,Treatment given,Recovering
+AE-000244,TRG-01134,27,Fever,Mild,No,Possible,None,Recovered
+AE-000245,TRG-01135,11,Vomiting,Severe,No,Unlikely,Treatment given,Recovered
+AE-000246,TRG-01135,5,Diarrhoea worsening,Mild,No,Unrelated,Treatment given,Recovered
+AE-000247,TRG-01143,24,Abdominal discomfort,Moderate,No,Unlikely,None,Recovered
+AE-000248,TRG-01146,20,Vomiting,Moderate,No,Unlikely,Study intervention interrupted,Recovering
+AE-000249,TRG-01148,4,Diarrhoea worsening,Moderate,No,Unrelated,Treatment given,Recovering
+AE-000250,TRG-01161,20,Fever,Mild,No,Unrelated,Treatment given,Recovered
+AE-000251,TRG-01173,7,Fever,Moderate,No,Unlikely,Treatment given,Recovered
+AE-000252,TRG-01177,26,Dehydration worsening,Moderate,No,Possible,Other,Unknown
+AE-000253,TRG-01186,20,Diarrhoea worsening,Mild,No,Unlikely,Study intervention interrupted,Recovered
+AE-000254,TRG-01192,10,Dehydration worsening,Mild,No,Unrelated,Other,Recovered
+AE-000255,TRG-01194,21,Diarrhoea worsening,Moderate,No,Possible,Treatment given,Recovered
+AE-000256,TRG-01196,25,Abdominal discomfort,Severe,Yes,Possible,None,Recovered
+AE-000257,TRG-01201,19,Other,Mild,No,Probable,Other,Not recovered
+AE-000258,TRG-01208,11,Abdominal discomfort,Mild,No,Possible,Study intervention interrupted,Recovered
+AE-000259,TRG-01210,15,Fever,Mild,No,Unrelated,Study intervention interrupted,Recovered
+AE-000260,TRG-01215,2,Other,Moderate,No,Possible,Study intervention interrupted,Recovering
+AE-000261,TRG-01216,12,Fever,Severe,No,Possible,None,Not recovered
+AE-000262,TRG-01218,15,Rash,Mild,No,Possible,None,Recovered
+AE-000263,TRG-01234,14,Diarrhoea worsening,Mild,No,Unrelated,None,Recovered
+AE-000264,TRG-01235,13,Rash,Mild,No,Unlikely,Treatment given,Recovered
+AE-000265,TRG-01241,18,Other,Mild,No,Possible,None,Not recovered
+AE-000266,TRG-01242,6,Dehydration worsening,Mild,No,Possible,Other,Recovered
+AE-000267,TRG-01244,28,Other,Mild,No,Unlikely,Other,Recovered
+AE-000268,TRG-01250,17,Rash,Moderate,No,Unlikely,Hospitalisation,Recovered
+AE-000269,TRG-01250,22,Fever,Mild,No,Unrelated,None,Recovered
+AE-000270,TRG-01254,24,Other,Mild,No,Possible,Treatment given,Recovered
+AE-000271,TRG-01256,17,Fever,Mild,No,Possible,Study intervention interrupted,Recovered
+AE-000272,TRG-01258,12,Vomiting,Moderate,No,Unrelated,None,Recovered
+AE-000273,TRG-01261,19,Rash,Mild,No,Possible,Other,Recovering
+AE-000274,TRG-01261,2,Fever,Mild,No,Unlikely,Study intervention interrupted,Recovered
+AE-000275,TRG-01266,24,Vomiting,Mild,No,Unrelated,None,Recovered
+AE-000276,TRG-01267,10,Abdominal discomfort,Mild,No,Unrelated,None,Recovered
+AE-000277,TRG-01269,26,Fever,Mild,No,Possible,Treatment given,Recovered
+AE-000278,TRG-01281,4,Fever,Mild,No,Unrelated,None,Recovered
+AE-000279,TRG-01282,13,Vomiting,Moderate,No,Possible,None,Recovered
+AE-000280,TRG-01282,23,Diarrhoea worsening,Moderate,No,Possible,Study intervention interrupted,Recovered
+AE-000281,TRG-01291,7,Vomiting,Mild,No,Possible,Study intervention interrupted,Recovered
+AE-000282,TRG-01292,14,Fever,Moderate,No,Unrelated,None,Recovered
+AE-000283,TRG-01299,5,Fever,Mild,No,Unrelated,None,Recovered
+AE-000284,TRG-01302,26,Diarrhoea worsening,Moderate,No,Probable,Hospitalisation,Unknown
+AE-000285,TRG-01306,25,Rash,Moderate,No,Probable,Treatment given,Recovering
+AE-000286,TRG-01314,24,Rash,Mild,No,Unrelated,None,Recovered
+AE-000287,TRG-01316,27,Fever,Severe,Yes,Possible,Treatment given,Recovered
+AE-000288,TRG-01318,26,Other,Mild,No,Unrelated,None,Recovered
+AE-000289,TRG-01322,8,Vomiting,Moderate,No,Probable,Treatment given,Recovering
+AE-000290,TRG-01324,28,Abdominal discomfort,Mild,No,Unrelated,Treatment given,Recovered
+AE-000291,TRG-01336,14,Diarrhoea worsening,Mild,No,Possible,Hospitalisation,Unknown
+AE-000292,TRG-01341,20,Diarrhoea worsening,Mild,No,Unlikely,None,Recovered
+AE-000293,TRG-01342,7,Other,Mild,No,Unlikely,Hospitalisation,Recovered
+AE-000294,TRG-01343,2,Other,Mild,No,Possible,None,Recovered
+AE-000295,TRG-01356,21,Dehydration worsening,Mild,No,Unrelated,Treatment given,Recovered
+AE-000296,TRG-01384,11,Diarrhoea worsening,Moderate,No,Unrelated,Hospitalisation,Recovered
+AE-000297,TRG-01392,27,Fever,Mild,No,Unlikely,None,Recovered
+AE-000298,TRG-01397,20,Fever,Moderate,No,Probable,Other,Recovered
+AE-000299,TRG-01406,11,Diarrhoea worsening,Moderate,No,Probable,Other,Unknown
+AE-000300,TRG-01407,27,Rash,Mild,No,Probable,None,Recovered
+AE-000301,TRG-01408,13,Diarrhoea worsening,Mild,No,Possible,None,Recovered
+AE-000302,TRG-01414,20,Vomiting,Mild,No,Unrelated,Treatment given,Recovered
+AE-000303,TRG-01418,14,Other,Moderate,No,Possible,Treatment given,Recovered
+AE-000304,TRG-01427,27,Fever,Mild,No,Possible,Treatment given,Recovered
+AE-000305,TRG-01429,18,Other,Mild,No,Unrelated,Study intervention interrupted,Recovered
+AE-000306,TRG-01431,11,Diarrhoea worsening,Moderate,No,Unrelated,Other,Recovered
+AE-000307,TRG-01432,7,Abdominal discomfort,Mild,No,Possible,Treatment given,Recovered
+AE-000308,TRG-01438,26,Abdominal discomfort,Moderate,No,Possible,None,Recovered
+AE-000309,TRG-01440,11,Rash,Mild,No,Possible,None,Recovered
+AE-000310,TRG-01441,5,Diarrhoea worsening,Mild,No,Probable,Hospitalisation,Recovered
+AE-000311,TRG-01444,26,Fever,Moderate,No,Unrelated,Treatment given,Recovered
+AE-000312,TRG-01444,20,Other,Moderate,No,Unlikely,None,Recovered
+AE-000313,TRG-01446,28,Vomiting,Mild,No,Unrelated,None,Recovered
+AE-000314,TRG-01447,3,Other,Mild,No,Unrelated,Other,Recovered
+AE-000315,TRG-01448,2,Diarrhoea worsening,Mild,No,Possible,Treatment given,Recovered
+AE-000316,TRG-01453,25,Dehydration worsening,Mild,No,Unrelated,Other,Recovered
+AE-000317,TRG-01459,14,Fever,Moderate,No,Unrelated,Hospitalisation,Recovered
+AE-000318,TRG-01472,13,Dehydration worsening,Moderate,No,Possible,None,Recovered
+AE-000319,TRG-01474,27,Abdominal discomfort,Moderate,No,Possible,None,Recovered
+AE-000320,TRG-01482,27,Other,Mild,No,Possible,None,Recovered
+AE-000321,TRG-01487,21,Dehydration worsening,Moderate,No,Unrelated,None,Recovered
+AE-000322,TRG-01487,9,Diarrhoea worsening,Mild,No,Possible,Other,Recovered
+AE-000323,TRG-01490,4,Dehydration worsening,Mild,No,Possible,None,Recovered
+AE-000324,TRG-01516,19,Diarrhoea worsening,Mild,No,Probable,Treatment given,Recovered
+AE-000325,TRG-01518,22,Diarrhoea worsening,Moderate,No,Unlikely,Other,Recovered
+AE-000326,TRG-01524,1,Rash,Mild,No,Unrelated,Treatment given,Recovered
+AE-000327,TRG-01525,5,Fever,Severe,Yes,Possible,Study intervention interrupted,Recovered
+AE-000328,TRG-01529,12,Rash,Mild,No,Possible,None,Recovered
+AE-000329,TRG-01539,22,Vomiting,Mild,No,Possible,Study intervention interrupted,Recovering
+AE-000330,TRG-01541,25,Vomiting,Mild,No,Probable,None,Recovered
+AE-000331,TRG-01546,26,Vomiting,Moderate,No,Possible,None,Unknown
+AE-000332,TRG-01553,4,Diarrhoea worsening,Mild,No,Probable,Hospitalisation,Recovered
+AE-000333,TRG-01561,17,Other,Moderate,No,Possible,Study intervention interrupted,Recovered
+AE-000334,TRG-01566,7,Fever,Mild,No,Possible,None,Recovered
+AE-000335,TRG-01566,27,Fever,Severe,No,Possible,Study intervention interrupted,Recovered
+AE-000336,TRG-01571,9,Other,Mild,No,Possible,Hospitalisation,Recovered
+AE-000337,TRG-01573,6,Abdominal discomfort,Mild,No,Unrelated,Other,Recovered
+AE-000338,TRG-01580,6,Fever,Mild,No,Possible,None,Recovered
+AE-000339,TRG-01582,2,Vomiting,Mild,No,Possible,Treatment given,Recovered
+AE-000340,TRG-01586,6,Diarrhoea worsening,Mild,No,Unlikely,Study intervention interrupted,Recovered
+AE-000341,TRG-01595,5,Abdominal discomfort,Moderate,No,Possible,None,Recovered
+AE-000342,TRG-01599,9,Dehydration worsening,Mild,No,Unrelated,Hospitalisation,Recovered
+AE-000343,TRG-01602,17,Rash,Severe,No,Unlikely,Treatment given,Recovered
+AE-000344,TRG-01620,11,Dehydration worsening,Moderate,No,Possible,None,Recovered
+AE-000345,TRG-01628,15,Abdominal discomfort,Moderate,No,Unrelated,Treatment given,Recovered
+AE-000346,TRG-01631,14,Rash,Mild,No,Unrelated,None,Recovered
+AE-000347,TRG-01643,12,Vomiting,Mild,No,Possible,Hospitalisation,Recovered
+AE-000348,TRG-01655,16,Diarrhoea worsening,Mild,No,Possible,None,Recovered
+AE-000349,TRG-01655,9,Diarrhoea worsening,Mild,No,Unrelated,Treatment given,Recovered
+AE-000350,TRG-01660,2,Diarrhoea worsening,Mild,No,Possible,Treatment given,Recovered
+AE-000351,TRG-01660,5,Abdominal discomfort,Mild,No,Unlikely,Treatment given,Recovering
+AE-000352,TRG-01664,20,Vomiting,Moderate,No,Unrelated,Treatment given,Recovered
+AE-000353,TRG-01676,25,Other,Moderate,No,Unrelated,None,Recovered
+AE-000354,TRG-01676,5,Diarrhoea worsening,Mild,No,Unlikely,Treatment given,Recovered
+AE-000355,TRG-01689,27,Rash,Mild,No,Possible,Treatment given,Recovered
+AE-000356,TRG-01708,10,Vomiting,Mild,No,Unrelated,Treatment given,Recovered
+AE-000357,TRG-01708,21,Diarrhoea worsening,Moderate,No,Unlikely,Hospitalisation,Recovered
+AE-000358,TRG-01711,25,Vomiting,Mild,No,Unrelated,Other,Recovered
+AE-000359,TRG-01717,22,Diarrhoea worsening,Moderate,No,Possible,Study intervention interrupted,Recovered
+AE-000360,TRG-01718,17,Abdominal discomfort,Severe,No,Possible,Study intervention interrupted,Recovered
+AE-000361,TRG-01720,24,Vomiting,Moderate,No,Possible,Treatment given,Unknown
+AE-000362,TRG-01723,18,Diarrhoea worsening,Moderate,No,Unrelated,Other,Recovered
+AE-000363,TRG-01723,28,Abdominal discomfort,Moderate,No,Unrelated,Study intervention interrupted,Recovered
+AE-000364,TRG-01729,9,Fever,Mild,No,Unlikely,Hospitalisation,Recovered
+AE-000365,TRG-01734,3,Abdominal discomfort,Moderate,No,Unrelated,Study intervention interrupted,Recovered
+AE-000366,TRG-01736,1,Abdominal discomfort,Moderate,No,Probable,None,Recovered
+AE-000367,TRG-01747,1,Other,Mild,No,Possible,None,Recovered
+AE-000368,TRG-01749,1,Other,Mild,No,Unlikely,Treatment given,Recovered
+AE-000369,TRG-01750,6,Diarrhoea worsening,Severe,Yes,Probable,Treatment given,Recovered
+AE-000370,TRG-01750,26,Vomiting,Mild,No,Unrelated,None,Recovered
+AE-000371,TRG-01751,8,Abdominal discomfort,Moderate,No,Unrelated,Hospitalisation,Recovered
+AE-000372,TRG-01752,9,Fever,Moderate,No,Unrelated,Treatment given,Recovered
+AE-000373,TRG-01756,19,Vomiting,Severe,No,Unrelated,Treatment given,Recovered
+AE-000374,TRG-01779,10,Fever,Moderate,No,Possible,Study intervention interrupted,Recovered
+AE-000375,TRG-01780,23,Fever,Severe,Yes,Possible,Study intervention interrupted,Recovered
+AE-000376,TRG-01783,7,Abdominal discomfort,Mild,No,Unrelated,Study intervention interrupted,Recovered
+AE-000377,TRG-01784,7,Abdominal discomfort,Moderate,No,Possible,None,Not recovered
+AE-000378,TRG-01788,12,Fever,Mild,No,Possible,None,Not recovered
+AE-000379,TRG-01791,3,Diarrhoea worsening,Mild,No,Unlikely,Other,Recovered
+AE-000380,TRG-01791,9,Rash,Mild,No,Unlikely,None,Recovered
+AE-000381,TRG-01792,15,Rash,Moderate,No,Possible,Other,Recovered
+AE-000382,TRG-01803,2,Other,Mild,No,Unrelated,Treatment given,Recovered
+AE-000383,TRG-01812,26,Rash,Mild,No,Unlikely,Study intervention interrupted,Recovered
+AE-000384,TRG-01831,15,Vomiting,Mild,No,Unlikely,None,Recovered
+AE-000385,TRG-01839,15,Fever,Moderate,No,Possible,None,Recovered
+AE-000386,TRG-01839,16,Fever,Moderate,No,Possible,Study intervention interrupted,Recovered
+AE-000387,TRG-01842,11,Fever,Moderate,No,Possible,Treatment given,Recovering
+AE-000388,TRG-01847,20,Abdominal discomfort,Mild,No,Unrelated,None,Recovered
+AE-000389,TRG-01856,19,Vomiting,Mild,No,Unlikely,Hospitalisation,Recovered
+AE-000390,TRG-01858,28,Fever,Mild,No,Possible,Study intervention interrupted,Recovered
+AE-000391,TRG-01859,15,Vomiting,Mild,No,Unlikely,None,Recovered
+AE-000392,TRG-01859,3,Fever,Moderate,No,Unrelated,None,Recovered
+AE-000393,TRG-01864,18,Rash,Mild,No,Unlikely,Other,Recovered
+AE-000394,TRG-01872,11,Vomiting,Mild,No,Possible,Study intervention interrupted,Recovered
+AE-000395,TRG-01876,4,Other,Mild,No,Unlikely,Treatment given,Not recovered
+AE-000396,TRG-01881,15,Vomiting,Mild,No,Unrelated,Treatment given,Recovered
+AE-000397,TRG-01883,25,Diarrhoea worsening,Mild,No,Possible,None,Recovered
+AE-000398,TRG-01886,11,Other,Mild,No,Possible,Treatment given,Recovered
+AE-000399,TRG-01891,9,Fever,Mild,No,Possible,None,Recovered
+AE-000400,TRG-01898,5,Diarrhoea worsening,Mild,No,Unlikely,Treatment given,Recovering
+AE-000401,TRG-01902,4,Abdominal discomfort,Severe,Yes,Possible,Treatment given,Recovered
+AE-000402,TRG-01915,20,Dehydration worsening,Mild,No,Possible,Treatment given,Recovered
+AE-000403,TRG-01916,2,Rash,Moderate,No,Possible,None,Recovered
+AE-000404,TRG-01916,19,Fever,Mild,No,Unrelated,None,Recovered
+AE-000405,TRG-01916,1,Vomiting,Moderate,No,Probable,Treatment given,Recovered
+AE-000406,TRG-01917,13,Diarrhoea worsening,Mild,No,Unrelated,None,Recovered
+AE-000407,TRG-01926,15,Abdominal discomfort,Mild,No,Unlikely,Treatment given,Recovering
+AE-000408,TRG-01932,5,Dehydration worsening,Mild,Yes,Unlikely,Treatment given,Recovered
+AE-000409,TRG-01933,23,Diarrhoea worsening,Mild,No,Unrelated,Treatment given,Recovered
+AE-000410,TRG-01935,28,Vomiting,Mild,No,Unrelated,Hospitalisation,Recovering
+AE-000411,TRG-01940,23,Other,Severe,No,Unlikely,Treatment given,Recovered
+AE-000412,TRG-01942,4,Other,Moderate,No,Possible,Other,Recovered
+AE-000413,TRG-01946,12,Rash,Severe,Yes,Possible,Other,Recovered
+AE-000414,TRG-01946,28,Fever,Mild,No,Unrelated,Treatment given,Recovered
+AE-000415,TRG-01959,17,Other,Mild,No,Unlikely,Treatment given,Recovered
+AE-000416,TRG-01964,5,Dehydration worsening,Mild,No,Probable,None,Recovering
+AE-000417,TRG-01965,4,Dehydration worsening,Moderate,No,Probable,Treatment given,Recovered
+AE-000418,TRG-01965,10,Vomiting,Moderate,No,Unrelated,None,Recovered
+AE-000419,TRG-01967,3,Vomiting,Mild,No,Probable,Treatment given,Recovered
+AE-000420,TRG-01973,8,Fever,Moderate,No,Possible,Study intervention interrupted,Recovered
+AE-000421,TRG-01983,5,Abdominal discomfort,Mild,No,Probable,Hospitalisation,Recovered
+AE-000422,TRG-01984,4,Vomiting,Mild,No,Unrelated,Study intervention interrupted,Recovered
+AE-000423,TRG-01993,26,Rash,Mild,No,Possible,None,Recovering
+AE-000424,TRG-02001,25,Rash,Mild,No,Possible,Other,Recovered
+AE-000425,TRG-02002,12,Abdominal discomfort,Severe,No,Unrelated,Hospitalisation,Recovered
+AE-000426,TRG-02008,18,Other,Mild,No,Possible,Treatment given,Recovered
+AE-000427,TRG-02014,3,Fever,Moderate,No,Unrelated,Other,Recovered
+AE-000428,TRG-02017,28,Abdominal discomfort,Mild,No,Unrelated,Study intervention interrupted,Recovered
+AE-000429,TRG-02023,11,Vomiting,Mild,No,Unrelated,None,Unknown
+AE-000430,TRG-02029,21,Abdominal discomfort,Severe,No,Unrelated,Hospitalisation,Recovered
+AE-000431,TRG-02035,8,Diarrhoea worsening,Mild,No,Possible,Study intervention interrupted,Recovered
+AE-000432,TRG-02037,17,Rash,Mild,No,Unrelated,None,Recovered
+AE-000433,TRG-02038,8,Vomiting,Mild,No,Unlikely,Treatment given,Recovered
+AE-000434,TRG-02038,23,Dehydration worsening,Moderate,No,Unrelated,Hospitalisation,Recovered
+AE-000435,TRG-02047,20,Vomiting,Mild,No,Possible,Other,Recovered
+AE-000436,TRG-02047,2,Other,Mild,No,Possible,None,Recovered
+AE-000437,TRG-02048,6,Fever,Mild,No,Possible,None,Recovered
+AE-000438,TRG-02050,3,Other,Mild,No,Probable,Study intervention interrupted,Recovered
+AE-000439,TRG-02053,19,Vomiting,Mild,No,Possible,Treatment given,Recovered
+AE-000440,TRG-02053,18,Other,Moderate,No,Unlikely,Treatment given,Recovered
+AE-000441,TRG-02073,23,Vomiting,Moderate,No,Unlikely,Treatment given,Recovered
+AE-000442,TRG-02073,7,Other,Mild,No,Unrelated,Treatment given,Recovered
+AE-000443,TRG-02087,20,Diarrhoea worsening,Mild,No,Possible,None,Recovered
+AE-000444,TRG-02093,16,Diarrhoea worsening,Moderate,No,Unlikely,Study intervention interrupted,Recovered
+AE-000445,TRG-02094,6,Rash,Moderate,No,Possible,Study intervention interrupted,Recovering
+AE-000446,TRG-02109,28,Vomiting,Moderate,No,Unrelated,Other,Unknown
+AE-000447,TRG-02117,15,Diarrhoea worsening,Mild,No,Possible,Other,Recovered
+AE-000448,TRG-02117,22,Diarrhoea worsening,Mild,No,Possible,Study intervention interrupted,Not recovered
+AE-000449,TRG-02137,20,Dehydration worsening,Moderate,Yes,Possible,None,Unknown
+AE-000450,TRG-02137,3,Abdominal discomfort,Mild,No,Unlikely,Treatment given,Recovering
+AE-000451,TRG-02141,6,Dehydration worsening,Mild,No,Unrelated,None,Recovered
+AE-000452,TRG-02143,10,Other,Mild,No,Possible,Treatment given,Recovered
+AE-000453,TRG-02152,8,Diarrhoea worsening,Moderate,No,Unlikely,Hospitalisation,Recovered
+AE-000454,TRG-02152,14,Fever,Mild,No,Unlikely,None,Recovered
+AE-000455,TRG-02159,11,Dehydration worsening,Mild,No,Probable,None,Recovered
+AE-000456,TRG-02162,13,Vomiting,Mild,No,Unlikely,Treatment given,Recovered
+AE-000457,TRG-02163,8,Fever,Moderate,No,Probable,Hospitalisation,Recovering
+AE-000458,TRG-02167,13,Vomiting,Moderate,No,Possible,Treatment given,Recovered
+AE-000459,TRG-02170,24,Rash,Moderate,No,Unlikely,None,Recovered
+AE-000460,TRG-02171,28,Dehydration worsening,Moderate,No,Possible,Treatment given,Recovered
+AE-000461,TRG-02172,20,Diarrhoea worsening,Moderate,No,Possible,Other,Recovered
+AE-000462,TRG-02178,13,Fever,Mild,No,Unlikely,Treatment given,Recovered
+AE-000463,TRG-02181,16,Rash,Moderate,No,Unrelated,Study intervention interrupted,Recovered
+AE-000464,TRG-02186,24,Diarrhoea worsening,Mild,No,Unlikely,Hospitalisation,Recovered
+AE-000465,TRG-02187,5,Dehydration worsening,Mild,No,Possible,Hospitalisation,Recovered
+AE-000466,TRG-02192,25,Fever,Mild,No,Possible,Treatment given,Recovered
+AE-000467,TRG-02205,9,Fever,Mild,No,Possible,None,Recovered
+AE-000468,TRG-02207,15,Abdominal discomfort,Mild,No,Unlikely,None,Recovered
+AE-000469,TRG-02208,12,Other,Mild,No,Possible,None,Recovered
+AE-000470,TRG-02212,12,Fever,Mild,No,Possible,None,Recovered
+AE-000471,TRG-02214,23,Diarrhoea worsening,Mild,No,Unrelated,Treatment given,Recovered
+AE-000472,TRG-02219,25,Other,Mild,No,Unrelated,Treatment given,Recovering
+AE-000473,TRG-02223,6,Diarrhoea worsening,Mild,No,Unlikely,Study intervention interrupted,Recovered
+AE-000474,TRG-02224,7,Vomiting,Moderate,No,Unlikely,None,Recovered
+AE-000475,TRG-02225,11,Dehydration worsening,Mild,No,Possible,None,Recovered
+AE-000476,TRG-02226,5,Vomiting,Moderate,No,Probable,Hospitalisation,Recovered
+AE-000477,TRG-02226,8,Vomiting,Severe,Yes,Unrelated,Treatment given,Recovered
+AE-000478,TRG-02233,22,Vomiting,Mild,No,Possible,None,Recovered
+AE-000479,TRG-02234,22,Abdominal discomfort,Moderate,No,Possible,None,Recovered
+AE-000480,TRG-02237,13,Vomiting,Moderate,No,Possible,None,Recovered
+AE-000481,TRG-02251,5,Vomiting,Mild,No,Unlikely,Treatment given,Recovered
+AE-000482,TRG-02252,2,Rash,Severe,No,Possible,None,Recovered
+AE-000483,TRG-02253,14,Dehydration worsening,Moderate,No,Unrelated,None,Recovered
+AE-000484,TRG-02255,25,Other,Mild,No,Unrelated,None,Recovered
+AE-000485,TRG-02264,12,Abdominal discomfort,Severe,No,Probable,Treatment given,Recovered
+AE-000486,TRG-02265,26,Fever,Mild,No,Possible,None,Recovered
+AE-000487,TRG-02265,20,Diarrhoea worsening,Mild,No,Unrelated,Treatment given,Recovered
+AE-000488,TRG-02266,14,Fever,Moderate,No,Unrelated,None,Recovering
+AE-000489,TRG-02266,22,Vomiting,Moderate,No,Unlikely,Treatment given,Recovered
+AE-000490,TRG-02275,22,Diarrhoea worsening,Mild,No,Unrelated,Other,Recovered
+AE-000491,TRG-02275,15,Abdominal discomfort,Mild,No,Possible,Treatment given,Recovered
+AE-000492,TRG-02282,11,Abdominal discomfort,Moderate,No,Possible,Study intervention interrupted,Recovered
+AE-000493,TRG-02287,21,Vomiting,Severe,No,Unrelated,Treatment given,Recovering
+AE-000494,TRG-02290,5,Fever,Moderate,No,Unrelated,Treatment given,Recovered
+AE-000495,TRG-02296,20,Rash,Moderate,No,Possible,Treatment given,Recovered
+AE-000496,TRG-02302,3,Fever,Mild,No,Unlikely,None,Recovering
+AE-000497,TRG-02311,2,Rash,Moderate,No,Unrelated,Study intervention interrupted,Recovered
+AE-000498,TRG-02313,10,Diarrhoea worsening,Mild,No,Possible,None,Recovered
+AE-000499,TRG-02315,4,Abdominal discomfort,Moderate,No,Possible,Study intervention interrupted,Recovered
+AE-000500,TRG-02317,3,Diarrhoea worsening,Mild,No,Probable,Study intervention interrupted,Recovered
+AE-000501,TRG-02328,8,Vomiting,Moderate,No,Probable,Treatment given,Recovered
+AE-000502,TRG-02328,16,Other,Mild,No,Unlikely,Treatment given,Recovered
+AE-000503,TRG-02337,27,Vomiting,Mild,No,Unlikely,Treatment given,Recovered
+AE-000504,TRG-02339,13,Diarrhoea worsening,Mild,No,Unrelated,None,Recovered
+AE-000505,TRG-02340,10,Diarrhoea worsening,Mild,No,Probable,None,Recovered
+AE-000506,TRG-02342,14,Other,Mild,No,Possible,None,Recovered
+AE-000507,TRG-02344,16,Rash,Mild,No,Possible,Treatment given,Recovered
+AE-000508,TRG-02358,13,Dehydration worsening,Mild,No,Unlikely,None,Recovered
+AE-000509,TRG-02359,3,Vomiting,Moderate,No,Probable,Study intervention interrupted,Recovered
+AE-000510,TRG-02365,25,Abdominal discomfort,Moderate,No,Unrelated,Treatment given,Recovered
+AE-000511,TRG-02365,12,Dehydration worsening,Mild,No,Unrelated,None,Recovered
+AE-000512,TRG-02368,28,Fever,Mild,No,Unrelated,Treatment given,Recovered
+AE-000513,TRG-02371,26,Diarrhoea worsening,Severe,No,Unrelated,None,Recovered
+AE-000514,TRG-02374,12,Diarrhoea worsening,Mild,No,Possible,Hospitalisation,Recovering
+AE-000515,TRG-02378,18,Other,Moderate,No,Possible,Study intervention interrupted,Recovered
+AE-000516,TRG-02378,7,Other,Moderate,No,Probable,None,Recovered
+AE-000517,TRG-02382,10,Vomiting,Moderate,No,Unrelated,Study intervention interrupted,Recovered
+AE-000518,TRG-02382,17,Diarrhoea worsening,Mild,No,Unlikely,Treatment given,Recovered
+AE-000519,TRG-02383,10,Dehydration worsening,Mild,No,Possible,None,Recovered
+AE-000520,TRG-02385,21,Fever,Mild,No,Possible,Treatment given,Recovered
+AE-000521,TRG-02393,12,Abdominal discomfort,Mild,No,Unrelated,Other,Recovered
+AE-000522,TRG-02394,10,Diarrhoea worsening,Severe,Yes,Unrelated,None,Recovered
+AE-000523,TRG-02404,8,Abdominal discomfort,Mild,No,Possible,None,Recovered
+AE-000524,TRG-02410,2,Fever,Moderate,No,Unlikely,Hospitalisation,Recovered
+AE-000525,TRG-02414,17,Vomiting,Moderate,No,Possible,Study intervention interrupted,Recovered
+AE-000526,TRG-02417,11,Fever,Moderate,No,Possible,Hospitalisation,Recovered
+AE-000527,TRG-02422,24,Vomiting,Mild,No,Probable,Study intervention interrupted,Recovered
+AE-000528,TRG-02425,1,Rash,Mild,No,Unrelated,None,Recovered
+AE-000529,TRG-02429,8,Other,Moderate,No,Possible,None,Recovered
+AE-000530,TRG-02430,2,Dehydration worsening,Mild,No,Unrelated,Study intervention interrupted,Recovered
+AE-000531,TRG-02442,5,Dehydration worsening,Severe,Yes,Unlikely,Treatment given,Recovered
+AE-000532,TRG-02444,22,Diarrhoea worsening,Moderate,No,Possible,None,Recovered
+AE-000533,TRG-02448,5,Diarrhoea worsening,Mild,No,Unlikely,Treatment given,Recovered
+AE-000534,TRG-02456,2,Fever,Moderate,No,Possible,Treatment given,Recovered
+AE-000535,TRG-02467,17,Abdominal discomfort,Mild,No,Unrelated,None,Recovered
+AE-000536,TRG-02471,3,Diarrhoea worsening,Moderate,No,Probable,None,Recovered
+AE-000537,TRG-02474,26,Rash,Severe,No,Unrelated,None,Recovered
+AE-000538,TRG-02476,2,Dehydration worsening,Moderate,No,Possible,None,Recovered
+AE-000539,TRG-02482,5,Diarrhoea worsening,Mild,No,Unrelated,Treatment given,Recovered
+AE-000540,TRG-02487,13,Other,Mild,No,Unrelated,Treatment given,Recovered
+AE-000541,TRG-02498,3,Rash,Mild,No,Unrelated,None,Recovered
+AE-000542,TRG-02498,24,Diarrhoea worsening,Mild,No,Unrelated,Study intervention interrupted,Recovered
+AE-000543,TRG-02499,24,Abdominal discomfort,Moderate,No,Probable,Study intervention interrupted,Recovered
+AE-000544,TRG-02504,16,Other,Mild,No,Unrelated,Study intervention interrupted,Recovered
+AE-000545,TRG-02505,9,Other,Moderate,No,Possible,Treatment given,Recovered
+AE-000546,TRG-02509,3,Diarrhoea worsening,Mild,No,Possible,None,Recovered
+AE-000547,TRG-02518,24,Fever,Severe,No,Possible,Other,Recovered
+AE-000548,TRG-02523,23,Other,Mild,No,Probable,Treatment given,Recovered
+AE-000549,TRG-02537,2,Fever,Mild,No,Unlikely,Treatment given,Recovered
+AE-000550,TRG-02540,8,Fever,Severe,Yes,Unlikely,Treatment given,Recovered
+AE-000551,TRG-02542,14,Fever,Mild,No,Probable,None,Recovered
+AE-000552,TRG-02551,9,Rash,Mild,No,Unrelated,Treatment given,Recovered
+AE-000553,TRG-02552,2,Diarrhoea worsening,Mild,No,Unrelated,Treatment given,Recovered
+AE-000554,TRG-02555,10,Abdominal discomfort,Moderate,No,Possible,None,Recovered
+AE-000555,TRG-02556,10,Dehydration worsening,Moderate,No,Unrelated,Treatment given,Recovered
+AE-000556,TRG-02557,3,Rash,Moderate,No,Unrelated,Treatment given,Recovered
+AE-000557,TRG-02558,4,Rash,Mild,No,Possible,Study intervention interrupted,Recovered
+AE-000558,TRG-02573,12,Vomiting,Mild,No,Probable,Other,Recovered
+AE-000559,TRG-02580,17,Rash,Mild,No,Unrelated,Treatment given,Recovered
+AE-000560,TRG-02600,26,Vomiting,Mild,No,Possible,None,Recovered
+AE-000561,TRG-02608,7,Fever,Mild,No,Unrelated,Treatment given,Recovered
+AE-000562,TRG-02610,13,Fever,Mild,No,Unrelated,Treatment given,Recovered
+AE-000563,TRG-02622,15,Fever,Moderate,No,Unlikely,Study intervention interrupted,Recovering
+AE-000564,TRG-02622,17,Abdominal discomfort,Severe,No,Possible,None,Recovered
+AE-000565,TRG-02622,19,Fever,Mild,No,Possible,Treatment given,Recovered
+AE-000566,TRG-02625,16,Dehydration worsening,Mild,No,Possible,None,Recovered
+AE-000567,TRG-02626,6,Vomiting,Moderate,No,Possible,Other,Recovered
+AE-000568,TRG-02627,16,Rash,Moderate,No,Unrelated,Study intervention interrupted,Recovered
+AE-000569,TRG-02628,15,Dehydration worsening,Mild,No,Possible,None,Not recovered
+AE-000570,TRG-02638,7,Fever,Severe,Yes,Unlikely,None,Recovered
+AE-000571,TRG-02641,18,Diarrhoea worsening,Mild,No,Probable,Treatment given,Recovered
+AE-000572,TRG-02642,10,Fever,Mild,No,Unrelated,None,Recovered
+AE-000573,TRG-02652,16,Abdominal discomfort,Mild,No,Unrelated,None,Recovered
+AE-000574,TRG-02653,21,Fever,Mild,No,Probable,Hospitalisation,Recovered
+AE-000575,TRG-02653,5,Vomiting,Mild,No,Possible,Study intervention interrupted,Recovered
+AE-000576,TRG-02657,21,Fever,Mild,No,Possible,Treatment given,Recovered
+AE-000577,TRG-02659,7,Vomiting,Severe,No,Possible,Treatment given,Recovered
+AE-000578,TRG-02664,5,Abdominal discomfort,Mild,No,Unrelated,Other,Recovered
+AE-000579,TRG-02664,15,Abdominal discomfort,Mild,No,Unlikely,Other,Recovered
+AE-000580,TRG-02666,16,Rash,Mild,No,Unrelated,None,Recovered
+AE-000581,TRG-02667,21,Abdominal discomfort,Mild,No,Possible,Treatment given,Recovered
+AE-000582,TRG-02678,24,Vomiting,Moderate,No,Unrelated,None,Recovered
+AE-000583,TRG-02681,19,Other,Mild,No,Unlikely,None,Recovered
+AE-000584,TRG-02683,8,Diarrhoea worsening,Mild,No,Possible,None,Recovered
+AE-000585,TRG-02686,25,Other,Mild,No,Unlikely,Treatment given,Recovered
+AE-000586,TRG-02695,5,Fever,Severe,Yes,Unlikely,None,Recovering
+AE-000587,TRG-02698,2,Fever,Moderate,No,Unrelated,Treatment given,Recovering
+AE-000588,TRG-02704,8,Other,Mild,No,Probable,Treatment given,Recovered
+AE-000589,TRG-02705,23,Vomiting,Mild,No,Unrelated,None,Recovered
+AE-000590,TRG-02707,5,Dehydration worsening,Moderate,No,Possible,Treatment given,Recovering
+AE-000591,TRG-02711,20,Other,Mild,No,Unrelated,Treatment given,Recovered
+AE-000592,TRG-02741,14,Vomiting,Mild,No,Possible,None,Recovered
+AE-000593,TRG-02742,4,Abdominal discomfort,Mild,No,Unrelated,Study intervention interrupted,Recovered
+AE-000594,TRG-02745,20,Fever,Mild,No,Possible,Treatment given,Not recovered
+AE-000595,TRG-02751,5,Diarrhoea worsening,Mild,No,Unlikely,None,Recovered
+AE-000596,TRG-02758,17,Other,Mild,No,Unlikely,Treatment given,Recovered
+AE-000597,TRG-02766,11,Abdominal discomfort,Mild,No,Possible,None,Recovered
+AE-000598,TRG-02769,14,Other,Moderate,No,Possible,None,Recovering
+AE-000599,TRG-02771,16,Diarrhoea worsening,Mild,No,Unrelated,Study intervention interrupted,Recovered
+AE-000600,TRG-02771,18,Other,Moderate,No,Possible,Other,Recovered
+AE-000601,TRG-02775,26,Abdominal discomfort,Mild,No,Unrelated,Study intervention interrupted,Recovered
+AE-000602,TRG-02783,27,Dehydration worsening,Moderate,No,Possible,Study intervention interrupted,Recovered
+AE-000603,TRG-02790,15,Fever,Severe,No,Possible,Treatment given,Recovered
+AE-000604,TRG-02794,22,Fever,Mild,No,Unrelated,None,Recovered
+AE-000605,TRG-02796,19,Vomiting,Severe,No,Probable,None,Recovered
+AE-000606,TRG-02797,24,Abdominal discomfort,Mild,No,Possible,None,Recovering
+AE-000607,TRG-02800,12,Vomiting,Mild,No,Unlikely,None,Recovered

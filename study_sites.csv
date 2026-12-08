@@ -1,0 +1,9 @@
+site_id,country,site_name,region_label,latitude_approx,longitude_approx,site_coordinates_are_fictional
+KE_SITE_01,Kenya,Kenya Study Site 1,Kenya Region 1,-0.35,35.15,Yes
+KE_SITE_02,Kenya,Kenya Study Site 2,Kenya Region 2,-0.2,35.5,Yes
+KE_SITE_03,Kenya,Kenya Study Site 3,Kenya Region 3,-0.050000000000000044,35.849999999999994,Yes
+KE_SITE_04,Kenya,Kenya Study Site 4,Kenya Region 4,0.09999999999999998,36.199999999999996,Yes
+TZ_SITE_01,Tanzania,Tanzania Study Site 1,Tanzania Region 1,-5.7,36.4,Yes
+TZ_SITE_02,Tanzania,Tanzania Study Site 2,Tanzania Region 2,-5.4,36.8,Yes
+TZ_SITE_03,Tanzania,Tanzania Study Site 3,Tanzania Region 3,-5.1,37.2,Yes
+TZ_SITE_04,Tanzania,Tanzania Study Site 4,Tanzania Region 4,-4.8,37.6,Yes
